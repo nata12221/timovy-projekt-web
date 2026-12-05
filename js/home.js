@@ -19,8 +19,11 @@
     var items = (window.UPDATES || []).slice(0, 5);
     list.innerHTML = items.length
       ? items.map(function (u) {
+          var text = u.href
+            ? '<a class="update-link" href="' + e(u.href) + '">' + e(u.text) + "</a>"
+            : e(u.text);
           return '<li class="update" data-type="' + e(u.type) + '"><span class="update-dot" aria-hidden="true"></span><div><div>' +
-            e(u.text) + '</div><div class="update-date"><time>' + e(u.date) + "</time></div></div></li>";
+            text + '</div><div class="update-date"><time>' + e(u.date) + "</time></div></div></li>";
         }).join("")
       : '<li class="empty">Žiadne aktualizácie.</li>';
   }

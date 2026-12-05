@@ -62,13 +62,14 @@ window.Utils = {
   initials: function (name) {
     return String(name).split(" ").map(function (p) { return p[0]; }).join("").slice(0, 2).toUpperCase();
   },
-  /* Tlačidlá Zobraziť / Stiahnuť. PDF sa dá zobraziť, DOCX len stiahnuť. */
-  fileButtons: function (file, title) {
-    var e = Utils.esc, isPdf = Utils.ext(file) === "pdf";
-    var view = isPdf
-      ? '<a class="btn btn--primary btn--sm" href="' + e(file) + '" target="_blank" rel="noopener">Zobraziť<span class="sr-only"> – ' + e(title) + "</span></a>"
-      : '<span class="btn btn--primary btn--sm" aria-disabled="true" title="DOCX sa nedá zobraziť v prehliadači">Zobraziť</span>';
-    var dl = '<a class="btn btn--ghost btn--sm" href="' + e(file) + '" download>Stiahnuť ' + Utils.ext(file).toUpperCase() + "</a>";
+  /* PDF a obrázky sa dajú zobraziť v prehliadači, ostatné formáty stiahnuť. */
+  fileButtons: function (file, title, label) {
+    var e = Utils.esc, ext = Utils.ext(file), canView = /^(pdf|png|jpg|jpeg|webp|gif|svg)$/.test(ext);
+    var format = label || ext.toUpperCase();
+    var view = canView
+      ? '<a class="btn btn--primary btn--sm" href="' + e(file) + '" target="_blank" rel="noopener">Zobraziť' + (label ? " " + e(label) : "") + '<span class="sr-only"> – ' + e(title) + "</span></a>"
+      : "";
+    var dl = '<a class="btn btn--ghost btn--sm" href="' + e(file) + '" download>Stiahnuť ' + e(format) + "</a>";
     return view + dl;
   }
 };
