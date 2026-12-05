@@ -10,7 +10,7 @@
  */
 window.PROJECT_STATUS = [
   {
-    week: 49,
+    week: 12,
     date: "december 2026",
     description: "Zber a import do PostgreSQL sú pripravené na pravidelnú prevádzku. Nasleduje nasadenie na školský server, dlhodobejší zber a prvé analytické prehľady.",
     completed: [
@@ -33,7 +33,7 @@ window.PROJECT_STATUS = [
     ]
   },
   {
-    week: 46,
+    week: 9,
     date: "12. 11. 2026",
     description: "Dokončený scraper model v2, nový dátový model a crawler kategórií. Tím pripravoval databázu a automatizovaný víkendový tok.",
     completed: [
