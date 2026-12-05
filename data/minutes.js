@@ -39,5 +39,45 @@ window.MINUTES = [
     author: "Nemanja Polić",
     description: "Stav scrapera pre kosik.sk, plán zberu dát, návrh crawlera a dávkového spracovania, databázové možnosti a rozdelenie úloh na ďalšie obdobie.",
     file: "documents/minutes/zapisnica-04-2026-10-30.pdf"
+  },
+  {
+    number: 5,
+    title: "Vymedzenie rozsahu projektu a plán zberu dát",
+    date: "6. 10. 2026",
+    author: "Natália Žilová",
+    description: "Rozdelenie zadania na zber, spracovanie, analýzu a predikciu cien a určenie pravidelného zberu údajov ako priority prvého semestra.",
+    file: "documents/minutes/zapisnica-05-2026-10-06.pdf"
+  },
+  {
+    number: 6,
+    title: "Návrh automatizovaného zberu z kosik.sk",
+    date: "13. 10. 2026",
+    author: "Natália Žilová",
+    description: "Posúdenie Crawl4AI a Playwright, návrh požadovaných atribútov produktov a využitie modelu Qwen na jednotnú kategorizáciu.",
+    file: "documents/minutes/zapisnica-06-2026-10-13.pdf"
+  },
+  {
+    number: 7,
+    title: "Databázové uloženie a historizácia cien",
+    date: "22. 10. 2026",
+    author: "Martin Ljavo",
+    description: "Porovnanie PostgreSQL a MongoDB, oddelenie produktov od cenových pozorovaní a návrh surového archívu vo formáte JSONL.",
+    file: "documents/minutes/zapisnica-07-2026-10-22.pdf"
+  },
+  {
+    number: 8,
+    title: "Crawler, dávkové spracovanie a víkendový zber",
+    date: "28. 10. 2026",
+    author: "Nemanja Polić",
+    description: "Návrh crawlera produktov, dávkového spracovania, obmedzenia frekvencie požiadaviek a rozdelenia zberu medzi víkendové dni.",
+    file: "documents/minutes/zapisnica-08-2026-10-28.pdf"
+  },
+  {
+    number: 9,
+    title: "Stav systému a pripravenosť na nasadenie",
+    date: "3. 12. 2026",
+    author: "Natália Žilová",
+    description: "Zhodnotenie automatizovaného toku od zberu cez Qwen a JSONL po PostgreSQL, odolnosti systému a pripravenosti na školský server.",
+    file: "documents/minutes/zapisnica-09-2026-12-03.pdf"
   }
 ];
