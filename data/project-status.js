@@ -32,7 +32,6 @@ window.PROJECT_STATUS = [
       { title: "Zdôvodniť výber kategórií a podkategórií a odhadnúť dennú a týždennú kapacitu úložiska", owner: "Tím AI PARKY" },
       { title: "Porovnať využitie GPU pri dávkovom spracovaní a pri spracovaní súbežne so zberom", owner: "Tím AI PARKY" },
       { title: "Dohodnúť čas zberu a pravidlo, ku ktorému dňu priradiť ceny po polnoci", owner: "Tím AI PARKY" },
-      { title: "Pripraviť sebahodnotenie prínosu každého člena tímu", owner: "Tím AI PARKY" },
       { title: "V ďalšom semestri vyvíjať a testovať modely na predikciu cien", owner: "Tím AI PARKY" }
     ]
   },
