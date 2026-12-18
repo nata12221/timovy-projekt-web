@@ -10,7 +10,7 @@
  */
 window.PROJECT_STATUS = [
   {
-    week: 14,
+    week: 12,
     date: "18. 12. 2026",
     description: "Ceny z Košíka už zbierame denne. Cez CenySlovensko sme získali údaje zo šiestich ďalších reťazcov. Najbližšie importujeme ceny za približne jeden rok a na grafoch porovnáme ich vývoj pri vybraných produktoch.",
     completed: [
@@ -36,7 +36,7 @@ window.PROJECT_STATUS = [
     ]
   },
   {
-    week: 12,
+    week: 10,
     date: "3. 12. 2026",
     description: "Tím prepojil zber z kosik.sk a klasifikáciu modelom Qwen s denným archívom JSONL a importom do PostgreSQL. Na stretnutí sa dohodol na prechode z víkendového na denný zber a na rozšírení zdrojov cien.",
     completed: [
@@ -64,7 +64,7 @@ window.PROJECT_STATUS = [
     ]
   },
   {
-    week: 9,
+    week: 7,
     date: "12. 11. 2026",
     description: "Dokončený scraper model v2, nový dátový model a crawler kategórií. Tím pripravoval databázu a automatizovaný víkendový tok.",
     completed: [
