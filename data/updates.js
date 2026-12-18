@@ -7,6 +7,24 @@
 window.UPDATES = [
   {
     type: "status",
+    text: "Pri prvom úplnom zbere 14. decembra sme na Košíku zaznamenali 4 321 rôznych produktov.",
+    date: "18. 12. 2026",
+    href: "status.html"
+  },
+  {
+    type: "minutes",
+    text: "Tri zápisnice z 3. a 18. decembra zachytávajú prechod na denný zber, prípravu nasadenia a plán importu historických cien.",
+    date: "18. 12. 2026",
+    href: "minutes.html"
+  },
+  {
+    type: "document",
+    text: "Nová prezentácia AI PARKY mapuje zmeny od PR #20 po #30 vrátane zberu cien zo šiestich ďalších reťazcov.",
+    date: "18. 12. 2026",
+    href: "documentation.html"
+  },
+  {
+    type: "status",
     text: "Systém je technicky pripravený na nasadenie; čaká sa na SSH prístup k školskému serveru.",
     date: "5. 12. 2026",
     href: "status.html"

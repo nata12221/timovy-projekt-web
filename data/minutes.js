@@ -77,7 +77,23 @@ window.MINUTES = [
     title: "Stav systému a pripravenosť na nasadenie",
     date: "3. 12. 2026",
     author: "Natália Žilová",
-    description: "Zhodnotenie automatizovaného toku od zberu cez Qwen a JSONL po PostgreSQL, odolnosti systému a pripravenosti na školský server.",
+    description: "Víkendový zber zo 46 podkategórií na kosik.sk, klasifikácia modelom Qwen, import z JSONL do PostgreSQL a príprava nasadenia na školský server.",
     file: "documents/minutes/zapisnica-09-2026-12-03.pdf"
+  },
+  {
+    number: 10,
+    title: "Prechod na denný zber a vlastné kategórie produktov",
+    date: "3. 12. 2026",
+    author: "Martin Ljavo",
+    description: "Tím sa dohodol na zbere zo všetkých kategórií počas celého týždňa, pridaní cien z CenySlovensko a vlastných pravidlách triedenia pre Qwen. Cieľom je nasadiť aplikáciu na školský server do konca roka.",
+    file: "documents/minutes/zapisnica-10-2026-12-03.pdf"
+  },
+  {
+    number: 11,
+    title: "Plán analýzy cien v siedmich obchodných reťazcoch",
+    date: "18. 12. 2026",
+    author: "Natália Žilová",
+    description: "Dohoda o importe histórie cien z CenySlovensko a príprave grafov. Tím riešil aj výber produktov, kapacitu úložiska a lepšie využitie GPU.",
+    file: "documents/minutes/zapisnica-11-2026-12-18.pdf"
   }
 ];

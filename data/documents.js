@@ -21,6 +21,20 @@ window.DOCUMENT_CATEGORIES = [
 
 window.DOCUMENTS = [
   {
+    id: "ai-parky-sprava-od-pr20",
+    title: "AI PARKY – správa o zmenách od PR #20",
+    category: "Technická dokumentácia",
+    version: "1.0",
+    author: "Natália Žilová, Nemanja Polić, Filip Štrba, Nikita Ziborov, Martin Ljavo",
+    added: "18. 12. 2026",
+    updated: "18. 12. 2026",
+    description: "Prehľad zmien od 3. do 18. decembra 2026 (PR #20 – #30). Prezentácia opisuje denný zber z Košíka, ceny zo šiestich ďalších reťazcov, úpravy klasifikácie a známe problémy.",
+    files: [
+      "documents/documentation/technical/ai-parky-sprava-od-pr20.pdf",
+      "documents/documentation/technical/ai-parky-sprava-od-pr20.pptx"
+    ]
+  },
+  {
     id: "ai-parky-stav-a-nasadenie",
     title: "AI PARKY – stav projektu a pripravenosť na nasadenie",
     category: "Technická dokumentácia",
